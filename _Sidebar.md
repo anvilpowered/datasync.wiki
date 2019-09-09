@@ -1,3 +1,9 @@
 # MSDataSync
 
-[Getting started](https://github.com/MilSpecSG/MSDataSync/wiki/Getting-started)
+## Getting started
+
+[Installation](https://github.com/MilSpecSG/MSDataSync/wiki/Getting-started)
+
+### Database setup
+
+[MongoDB](https://github.com/MilSpecSG/MSDataSync/wiki/MongoDB)
