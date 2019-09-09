@@ -2,6 +2,7 @@
 
 - `/sync`
   - `/sync help` Shows base help page.
+  - `/sync info` Shows info page.
   - `/sync lock [<on:off>]` Locks / unlocks commands.
   - `/sync optimize, opt, o` Optimize base command (To delete old snapshots)
   - `/sync reload` Reloads plugins
