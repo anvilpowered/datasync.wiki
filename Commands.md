@@ -8,6 +8,8 @@
   - `/sync snapshot, snap, s` Snapshot base command
   - `/sync upload, up` Uploads all players on the server.
 
+# Sub commands
+
 - `/sync optimize`
   - `/sync optimize help` Shows optimize help page.
   - `/sync optimize info, i` Gets info on current manual optimization
