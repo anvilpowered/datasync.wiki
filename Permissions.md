@@ -1,30 +1,35 @@
 # Permissions
 
-### msdatasync.command.sync
-- `/sync help`
-- `/sync upload`
+### msdatasync.snapshot.base
 - `/sync snapshot`
-- `/sync snapshot create`
-- `/sync snapshot delete`
 - `/sync snapshot help`
 - `/sync snapshot info`
 - `/sync snapshot list`
+
+### msdatasync.snapshot.create
+- `/sync snapshot create`
+- `/sync upload`
+
+### msdatasync.snapshot.view.base
+- `/sync snapshot view` (no editing)
+
+### msdatasync.snapshot.view.edit
+- `/sync snapshot view` (with editing)
+
+### msdatasync.snapshot.restore
 - `/sync snapshot restore`
 
-### msdatasync.command.reload
+### msdatasync.snapshot.delete
+- `/sync snapshot delete`
+
+### msdatasync.reload
 - `/sync reload`
 
-### msdatatsync.command.lock
+### msdatatsync.lock
 - `/sync lock`
 
-### msdatasync.command.snapshot.base
-- `/sync snapshot edit` (will open inventory GUI but no editing)
-
-### msdatasync.command.snapshot.edit
-- `/sync snapshot edit`
-
-### msdatasync.command.optimize.base
+### msdatasync.optimize.base
 - `/sync optimize` (cannot use mode `all`)
 
-### msdatasync.command.optimize.all
+### msdatasync.optimize.all
 - `/sync optimize` (with mode `all` too)
