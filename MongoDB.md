@@ -6,7 +6,7 @@
 
 2. `sudo apt install -y mongodb`
 
-That's it (if the Mo server is on your local machine)!
+That's it (if the MongoDB server is on your local machine)!
 
 _Please note that MongoDB will prevent any external connection by default._
 
