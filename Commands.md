@@ -13,7 +13,7 @@
 - `/sync optimize`
   - `/sync optimize help` Shows optimize help page.
   - `/sync optimize info, i` Gets info on current manual optimization
-  - `/sync optimize start, s <all:user> [<user>]` Starts manual optimization, deletes old snapshots`
+  - `/sync optimize start, s <all:user> [<user>]` Starts manual optimization, deletes old snapshots. (mode `all` will optimize EVERY user in the database)
   - `/sync optimize stop` Stops manual optimization.
 
 - `/sync snapshot`
