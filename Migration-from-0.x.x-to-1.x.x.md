@@ -1,4 +1,16 @@
-Follow these steps to migrate your existing data from version 0.x.x to 1.x.x
+### Follow these steps to migrate your existing data from version 0.x.x to 1.x.x
+
+## Config
+
+1. Migrate MongoDB first using steps below
+2. Make sure server is off
+3. Rename config file `msdatasync.conf` to `msdatasync_old.conf`
+4. Put 1.x.x jar into mods or plugins folder and remove the old version
+5. Start server
+6. Open both config files `msdatasync.conf` (the newly generated one) and `msdatasync_old.conf` in a text editor
+7. Copy settings over where appropriate (structure changed slightly) and save file
+8. Run `/sync reload` or restart server
+9. Done!
 
 ## MongoDB
 
