@@ -1,35 +1,35 @@
 # Permissions
 
-### msdatasync.snapshot.base
+### datasync.snapshot.base
 - `/sync snapshot`
 - `/sync snapshot help`
 - `/sync snapshot info`
 - `/sync snapshot list`
 
-### msdatasync.snapshot.create
+### datasync.snapshot.create
 - `/sync snapshot create`
 - `/sync upload`
 
-### msdatasync.snapshot.view.base
+### datasync.snapshot.view.base
 - `/sync snapshot view` (no editing)
 
-### msdatasync.snapshot.view.edit
+### datasync.snapshot.view.edit
 - `/sync snapshot view` (with editing)
 
-### msdatasync.snapshot.restore
+### datasync.snapshot.restore
 - `/sync snapshot restore`
 
-### msdatasync.snapshot.delete
+### datasync.snapshot.delete
 - `/sync snapshot delete`
 
-### msdatasync.reload
+### datasync.reload
 - `/sync reload`
 
-### msdatatsync.lock
+### datatsync.lock
 - `/sync lock`
 
-### msdatasync.optimize.base
+### datasync.optimize.base
 - `/sync optimize` (cannot use mode `all`)
 
-### msdatasync.optimize.all
+### datasync.optimize.all
 - `/sync optimize` (with mode `all` too)
