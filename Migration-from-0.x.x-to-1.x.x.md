@@ -1,3 +1,5 @@
+## This guide is outdated and only applies for MSDataSync (not DataSync)
+
 ### Follow these steps to migrate your existing data from version 0.x.x to 1.x.x
 
 ## Config
