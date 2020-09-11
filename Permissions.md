@@ -25,7 +25,7 @@
 ### datasync.reload
 - `/sync reload`
 
-### datatsync.lock
+### datasync.lock
 - `/sync lock`
 
 ### datasync.optimize.base
